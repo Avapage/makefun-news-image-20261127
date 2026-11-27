@@ -180,7 +180,7 @@ TILES = [
      "Overnight attack; air defences down 110, one killed.",
      drone, INK),
     ("UNITED STATES", "THANKSGIVING STORMS CUT POWER",
-     "More than 800,000 homes dark across both coasts.",
+     "More than 800,000 homes dark on Thanksgiving.",
      storm, (96, 104, 116)),
     ("WASHINGTON", "TRUMP TELLS PUTIN: PULL BACK",
      "President says he pressed Moscow to end aggression in Europe.",
